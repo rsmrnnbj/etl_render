@@ -1,0 +1,1 @@
+postgresql://db_nako_sx2g_user:yq924TABUGSgVewCGPP5RwAMVYjplgSq@dpg-d8199augvqtc73e6oe6g-a.singapore-postgres.render.com/db_nako_sx2g
